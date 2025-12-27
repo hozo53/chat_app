@@ -1,0 +1,35 @@
+name: chat_app
+description: "Realtime Chat Application"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  # HTTP
+  dio: ^5.4.0
+
+  # Secure Token Storage
+  flutter_secure_storage: ^9.0.0
+
+  # JWT decode (auto-login için)
+  jwt_decoder: ^2.0.1
+
+  # SignalR (Realtime chat)
+  signalr_netcore: ^1.3.6
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
